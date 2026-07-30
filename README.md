@@ -1,4 +1,4 @@
-# Redmine用テーマ "farend basic"
+# ViewPagerIndicator
 
 ## このテーマについて
 
@@ -28,7 +28,7 @@ Redmine用のカスタムテーマです。日本語環境で見やすい画面�
 Redmineのインストールディレクトリで以下のコマンドを実行してください。
 
 ```
-git clone https://github.com/farend/redmine_theme_farend_basic.git themes/farend_basic
+git clone https://github.com/farend/ViewPagerIndicator.git themes/farend_basic
 ```
 
 #### Redmine 6.0 の場合
@@ -36,7 +36,7 @@ git clone https://github.com/farend/redmine_theme_farend_basic.git themes/farend
 Redmineのインストールディレクトリで以下のコマンドを実行してください。
 
 ```
-git clone -b redmine6.0 https://github.com/farend/redmine_theme_farend_basic.git themes/farend_basic
+git clone -b redmine6.0 https://github.com/farend/ViewPagerIndicator.git themes/farend_basic
 ```
 
 #### Redmine 5.1 以前の場合
@@ -44,7 +44,7 @@ git clone -b redmine6.0 https://github.com/farend/redmine_theme_farend_basic.git
 Redmineのインストールディレクトリで以下のコマンドを実行してください。
 
 ```
-git clone -b redmine5.1 https://github.com/farend/redmine_theme_farend_basic.git public/themes/farend_basic
+git clone -b redmine5.1 https://github.com/farend/ViewPagerIndicator.git public/themes/farend_basic
 ```
 
 ### 2: テーマの設定を変更
