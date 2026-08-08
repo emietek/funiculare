@@ -1,4 +1,4 @@
-# ViewPagerIndicator
+# FacicoChin
 
 ## このテーマについて
 
