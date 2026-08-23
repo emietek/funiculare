@@ -1,4 +1,4 @@
-# FacicoChin
+# compchem-book
 
 ## このテーマについて
 
