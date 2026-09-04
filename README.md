@@ -1,4 +1,4 @@
-# compchem-book
+# TechBooster
 
 ## このテーマについて
 
