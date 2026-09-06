@@ -1,4 +1,4 @@
-# TechBooster
+# resize-image
 
 ## このテーマについて
 
