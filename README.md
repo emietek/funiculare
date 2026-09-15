@@ -1,4 +1,4 @@
-# resize-image
+# server-side
 
 ## このテーマについて
 
